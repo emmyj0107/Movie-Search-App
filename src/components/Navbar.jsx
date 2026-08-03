@@ -10,7 +10,7 @@ function Navbar() {
           to="/"
           className="flex items-center gap-3"
         >
-          <span className="text-3xl">🎬</span>
+          <span className="text-3xl"></span>
 
           <h1 className="text-3xl font-bold text-red-500">
             M-Explorer
@@ -43,7 +43,7 @@ function Navbar() {
               }`
             }
           >
-            ❤️ Favorites
+             Favorites
           </NavLink>
 
           <NavLink
